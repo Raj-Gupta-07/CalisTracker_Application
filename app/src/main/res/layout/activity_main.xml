@@ -5,6 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#101410"
+    android:id="@+id/main"
     android:fillViewport="true"
     android:fitsSystemWindows="true">
 
@@ -17,37 +18,36 @@
         android:paddingTop="35dp"
         android:paddingBottom="25dp">
 
-        <!-- App Branding -->
+       
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="REPLOG"
+            android:text="CalisTracker"
             android:textColor="#A3E635"
-            android:textSize="16sp"
+            android:textSize="20sp"
             android:textStyle="bold"
-            android:letterSpacing="0.18"/>
+            android:letterSpacing="0.1"/>
 
-        <!-- Heading -->
+       
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="38dp"
-            android:text="Start your\nfitness journey."
+            android:text="Start your\nFitness journey."
             android:textColor="#FFFFFF"
             android:textSize="34sp"
             android:textStyle="bold"
-            android:lineSpacingExtra="3dp"/>
+            android:lineSpacingExtra="2dp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:layout_marginBottom="30dp"
-            android:text="Create an account and take control of your progress."
+            android:text="Create an account and save your progress."
             android:textColor="#9CA39B"
             android:textSize="14sp"/>
 
-        <!-- Full Name -->
         <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -60,7 +60,6 @@
             app:boxCornerRadiusBottomEnd="12dp"
             app:boxStrokeColor="#3D493D"
             app:hintTextColor="#A3E635"
-            app:startIconDrawable="@drawable/ic_person"
             app:startIconTint="#A3E635">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -75,7 +74,6 @@
 
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Email -->
         <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -89,7 +87,6 @@
             app:boxCornerRadiusBottomEnd="12dp"
             app:boxStrokeColor="#3D493D"
             app:hintTextColor="#A3E635"
-            app:startIconDrawable="@drawable/ic_email"
             app:startIconTint="#A3E635">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -103,7 +100,6 @@
 
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Password -->
         <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -117,7 +113,6 @@
             app:boxCornerRadiusBottomEnd="12dp"
             app:boxStrokeColor="#3D493D"
             app:hintTextColor="#A3E635"
-            app:startIconDrawable="@drawable/ic_lock"
             app:startIconTint="#A3E635"
             app:endIconMode="password_toggle"
             app:endIconTint="#A3E635">
@@ -133,7 +128,6 @@
 
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Confirm Password -->
         <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -147,7 +141,6 @@
             app:boxCornerRadiusBottomEnd="12dp"
             app:boxStrokeColor="#3D493D"
             app:hintTextColor="#A3E635"
-            app:startIconDrawable="@drawable/ic_lock"
             app:startIconTint="#A3E635"
             app:endIconMode="password_toggle"
             app:endIconTint="#A3E635">
@@ -163,18 +156,6 @@
 
         </com.google.android.material.textfield.TextInputLayout>
 
-        <!-- Terms -->
-        <CheckBox
-            android:id="@+id/cbTerms"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:buttonTint="#A3E635"
-            android:text="I agree to the Terms &amp; Conditions"
-            android:textColor="#B7BDB5"
-            android:textSize="13sp"/>
-
-        <!-- Register Button -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnRegister"
             android:layout_width="match_parent"
@@ -188,7 +169,6 @@
             app:cornerRadius="12dp"
             app:elevation="0dp"/>
 
-        <!-- Login Navigation -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
